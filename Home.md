@@ -1,2 +1,2 @@
 Welcome to the VLCWebCamp wiki,
-I made some screenshoots to realise how application is implemented.
+I made some screenshoots to realise how application is designed.
