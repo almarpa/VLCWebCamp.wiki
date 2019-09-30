@@ -1,0 +1,1 @@
+![Home Daily Prediction](https://user-images.githubusercontent.com/38918727/65866159-ad04df80-e374-11e9-99a0-b286ab3f3d10.jpg)
